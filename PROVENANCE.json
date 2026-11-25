@@ -1,0 +1,298 @@
+{
+  "capture_integration_provenance_sha256": "81d8d2dc90fde258148bbb872d8516bf9213453d4215d4a41ec0af27497056f1",
+  "file_inventory": {
+    ".devcontainer/Dockerfile": {
+      "classification": "Tiny Tapeout template Apache-2.0",
+      "input_sha256": "ce0ff9d91a400953f121f83186fd02c2151e3dcccc360b0e4947d8ea36eff04c",
+      "sha256": "ce0ff9d91a400953f121f83186fd02c2151e3dcccc360b0e4947d8ea36eff04c"
+    },
+    ".devcontainer/copy_tt_support_tools.sh": {
+      "classification": "Tiny Tapeout template Apache-2.0",
+      "input_sha256": "1955f567349cca921a961947ac0bee27942077b4cdbd0d72f99a49a4c0ec3435",
+      "sha256": "1955f567349cca921a961947ac0bee27942077b4cdbd0d72f99a49a4c0ec3435"
+    },
+    ".devcontainer/devcontainer.json": {
+      "classification": "Tiny Tapeout template Apache-2.0",
+      "input_sha256": "893f821c045fc7e465fac185e9ea591882ebaaad68fe05fc53036c92e3b5d69b",
+      "sha256": "893f821c045fc7e465fac185e9ea591882ebaaad68fe05fc53036c92e3b5d69b"
+    },
+    ".github/workflows/docs.yaml": {
+      "classification": "Tiny Tapeout template Apache-2.0",
+      "input_sha256": "9a61ef97f6dabf654792ea040f2c0afb8f763d17483d0fba52ce9ae72893dbb0",
+      "sha256": "9a61ef97f6dabf654792ea040f2c0afb8f763d17483d0fba52ce9ae72893dbb0"
+    },
+    ".github/workflows/fpga.yaml": {
+      "classification": "Tiny Tapeout template Apache-2.0",
+      "input_sha256": "1b957918724b3454442d307c0a22b6dfc35cecec6c54bb1fb4b625c134a2c657",
+      "sha256": "1b957918724b3454442d307c0a22b6dfc35cecec6c54bb1fb4b625c134a2c657"
+    },
+    ".github/workflows/gds.yaml": {
+      "classification": "Tiny Tapeout template Apache-2.0",
+      "input_sha256": "72b449d7e552a92814f3adba428550a84b88aa4373b9f5d9743d2080876eb729",
+      "sha256": "72b449d7e552a92814f3adba428550a84b88aa4373b9f5d9743d2080876eb729"
+    },
+    ".github/workflows/test.yaml": {
+      "classification": "Tiny Tapeout template Apache-2.0",
+      "input_sha256": "3a990054d61598ffbfdc89384cb4692979a99f54c22099364dd20d0a6ecd7bf2",
+      "sha256": "3a990054d61598ffbfdc89384cb4692979a99f54c22099364dd20d0a6ecd7bf2"
+    },
+    ".gitignore": {
+      "classification": "Tiny Tapeout template Apache-2.0",
+      "input_sha256": "2604093bf2d60943f1fd178db7bcb89a188c53a61260659db4b583fa88c92287",
+      "sha256": "2604093bf2d60943f1fd178db7bcb89a188c53a61260659db4b583fa88c92287"
+    },
+    ".vscode/extensions.json": {
+      "classification": "Tiny Tapeout template Apache-2.0",
+      "input_sha256": "660e9bafc4970b9d5333abc7920c16f7ffd037c92eae3a98a2502eee309faf52",
+      "sha256": "660e9bafc4970b9d5333abc7920c16f7ffd037c92eae3a98a2502eee309faf52"
+    },
+    ".vscode/settings.json": {
+      "classification": "Tiny Tapeout template Apache-2.0",
+      "input_sha256": "7e8716faf75d190bd27b428aec68d5ce3e5390b6029f92625fb988688063e48a",
+      "sha256": "7e8716faf75d190bd27b428aec68d5ce3e5390b6029f92625fb988688063e48a"
+    },
+    "LICENSE": {
+      "classification": "Tiny Tapeout template Apache-2.0",
+      "input_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    "README.md": {
+      "classification": "Zona original example and verification guide",
+      "input_sha256": "9baf0a5d5844def36c4dd63c0f58d010c08f9e7b67659fceb730caef2057c3c6",
+      "parent_sha256": "686b1701d29aa634e9ee6d3750e7d5c46a1ad2a35c64187ee98539c606059bae",
+      "sha256": "d7f41e61a7060db5f3f8f9785ba318a32117196bed24cb73feaf386851aa23fa"
+    },
+    "docs/info.md": {
+      "classification": "Zona original interface reference",
+      "input_sha256": "79838b89f615152a7f9052c7204bdf3ebfbb7ff5ea706707c44fef0f97a4159f",
+      "sha256": "79838b89f615152a7f9052c7204bdf3ebfbb7ff5ea706707c44fef0f97a4159f"
+    },
+    "firmware/assemble_zona.py": {
+      "classification": "Zona original release software staging",
+      "input_sha256": "cf99bdd79071b45ea37a5c1a670875d14cce75fed0b093df9372deb2e322bba3",
+      "sha256": "cf99bdd79071b45ea37a5c1a670875d14cce75fed0b093df9372deb2e322bba3"
+    },
+    "firmware/assembler.py": {
+      "classification": "Zona assembler capture opcode entries",
+      "input_sha256": "71ef07600b9361a166e493e1482cdc98e563246d03ca9c1bca1f077d4c38ab97",
+      "parent_sha256": "71ef07600b9361a166e493e1482cdc98e563246d03ca9c1bca1f077d4c38ab97",
+      "sha256": "a0be8da379ed0bf98caa5be5e32a50360fb86a0ff1760542634429a026d0430f"
+    },
+    "firmware/engine_contract.py": {
+      "classification": "Zona original contract and verified capture encoder integration",
+      "input_sha256": "357e49601c5b59b6cf0ac60e3ba5eb55c637cf46dfc4027f45716587aa14c839",
+      "parent_sha256": "357e49601c5b59b6cf0ac60e3ba5eb55c637cf46dfc4027f45716587aa14c839",
+      "sha256": "7842c63065596b02713daaa52e74be432c0c56bdf1c29e49de03b2ac3911d51a"
+    },
+    "firmware/i2c_write_52_1237.asm": {
+      "classification": "Zona original release software staging",
+      "input_sha256": "8f538da05559bca9bd3901ee39f550fe575133f9d565d1fb3f5dea482c37eca9",
+      "sha256": "8f538da05559bca9bd3901ee39f550fe575133f9d565d1fb3f5dea482c37eca9"
+    },
+    "firmware/i2c_write_52_1237.frames": {
+      "assembler_image_sha256": "6523d8003dfb933f78e1ea8005ee3cc894f7fa165ddc26c872066cfa4296a047",
+      "classification": "Zona deterministic host transaction test vector for the corresponding original firmware example",
+      "independent_generator_sha256": "af69f74bcf3ef27c287eba91fd0d62b8cc0663cc8d63508868b423f393c2910d",
+      "run_budget": 20000,
+      "sha256": "d61fb66e712406ad0291036431ad22d24c23c35bc5dba0f4cf29012d58c063b5"
+    },
+    "firmware/spi_tx_a5.asm": {
+      "classification": "Zona original release software staging",
+      "input_sha256": "df3f3a6cb869a71bdc370826e8f6f47552c93bd8944f8d7cfd8f4df564e02bf6",
+      "sha256": "df3f3a6cb869a71bdc370826e8f6f47552c93bd8944f8d7cfd8f4df564e02bf6"
+    },
+    "firmware/spi_tx_a5.frames": {
+      "assembler_image_sha256": "daf55c33e06c35cc6f83e743c6e8c817b5c9f946440319cc286b4d1196dbfa5c",
+      "classification": "Zona deterministic host transaction test vector for the corresponding original firmware example",
+      "independent_generator_sha256": "af69f74bcf3ef27c287eba91fd0d62b8cc0663cc8d63508868b423f393c2910d",
+      "run_budget": 2048,
+      "sha256": "b18b19a7363cf57f0cd60b58b9d0d24d612c87f4e729c2e182892b69fe45b414"
+    },
+    "firmware/uart_rx_434.asm": {
+      "classification": "Zona UART receive demonstration derived from the existing gate-tested image generator",
+      "gate_bench_sha256": "baf459d8832c6bd98ec207380b56c81f1946458e6995b9e0a036d4287349773a",
+      "sha256": "5f07bef5f4e26b254ef40667e915d42fc50c293274b1ea8e4503d2eeacb501c6",
+      "word_image_sha256": "9040b92bccfb1bffbe0cbc17fd816b5bb441921779bd8a8bedf7d96d1332a93a"
+    },
+    "firmware/uart_rx_434.frames": {
+      "classification": "Zona UART receive demonstration derived from the existing gate-tested image generator",
+      "gate_bench_sha256": "baf459d8832c6bd98ec207380b56c81f1946458e6995b9e0a036d4287349773a",
+      "sha256": "dc79d8ac2bb5138605b64877f8d9e914b08c53e618d03f06b917cbe38563b2eb",
+      "word_image_sha256": "9040b92bccfb1bffbe0cbc17fd816b5bb441921779bd8a8bedf7d96d1332a93a"
+    },
+    "firmware/uart_tx_96.asm": {
+      "classification": "Zona original release software staging",
+      "input_sha256": "7e5afab4a3019944dda50bf934018d13e25e08bd6594686a10e86622af7432e5",
+      "sha256": "7e5afab4a3019944dda50bf934018d13e25e08bd6594686a10e86622af7432e5"
+    },
+    "firmware/uart_tx_96.frames": {
+      "assembler_image_sha256": "358e34b729ac631bb6bf21a5cc3d4cb8680839988e9708fceb738a171e996267",
+      "classification": "Zona deterministic host transaction test vector for the corresponding original firmware example",
+      "independent_generator_sha256": "af69f74bcf3ef27c287eba91fd0d62b8cc0663cc8d63508868b423f393c2910d",
+      "run_budget": 64,
+      "sha256": "f8a419fe338adc7a15029f6554d0e8f05120b3f2ef6b4c1634e28e737918af5c"
+    },
+    "info.yaml": {
+      "classification": "Zona 8x4 reference metadata",
+      "input_sha256": "f86a4c756570802ff46b39a794dacec536bfb420ed8acfa74381b09d1cc556f8",
+      "sha256": "f86a4c756570802ff46b39a794dacec536bfb420ed8acfa74381b09d1cc556f8"
+    },
+    "src/config.json": {
+      "classification": "Zona mirrored SRAM reference configuration",
+      "input_sha256": "0bfa029fa40cdb7c2e4aa314dd84d54e8ccc6c6dbe57cffb958348577ef950aa",
+      "sha256": "ae37b7af41a03c40fc49f21b7cc9d2d8a058e9cd374fda8292860156cf041e1b"
+    },
+    "src/native_sram_pdn.tcl": {
+      "classification": "Zona frozen physical input",
+      "input_sha256": "df6a597320adbceacf433653a0174bb1c5d46122c8af768555bbe5f3179d1473",
+      "sha256": "df6a597320adbceacf433653a0174bb1c5d46122c8af768555bbe5f3179d1473"
+    },
+    "src/native_sram_stitch.tcl": {
+      "classification": "Zona owned PDN trace with verified eleven-gap plan and accepted worker helper",
+      "input_sha256": "29631a7608200af522e5933e4b3caabe8934985a34b427695a89a7d2438525e0",
+      "parent_sha256": "29631a7608200af522e5933e4b3caabe8934985a34b427695a89a7d2438525e0",
+      "sha256": "00295da42a0108ff59741edf1a46f02de62497cfbb38a0ede3b98185e3d52785"
+    },
+    "src/pin_engine.v": {
+      "classification": "Zona frozen physical input",
+      "input_sha256": "abac13a38c43ec89842e462e7c6cc7a5ba4a93a5d12256b3dd1e14e094b86b39",
+      "sha256": "abac13a38c43ec89842e462e7c6cc7a5ba4a93a5d12256b3dd1e14e094b86b39"
+    },
+    "src/program_store_64x32.v": {
+      "classification": "Zona frozen physical input",
+      "input_sha256": "77b8734e3527f129baeb86877f614a2282533f3c9513cfa6dc7e6c5196d2ca09",
+      "sha256": "77b8734e3527f129baeb86877f614a2282533f3c9513cfa6dc7e6c5196d2ca09"
+    },
+    "src/serial_loader.v": {
+      "classification": "Zona frozen physical input",
+      "input_sha256": "bfc8bc21a208069eb7dad9ed8074a0751a2e3765237326bff846a391fb66ac7d",
+      "sha256": "bfc8bc21a208069eb7dad9ed8074a0751a2e3765237326bff846a391fb66ac7d"
+    },
+    "src/sram_ports.vh": {
+      "classification": "Generated IHP SRAM port declaration",
+      "input_sha256": "d87b310c38837c5a836dbcd273df71bad220d31b6d0aa2f0bf51afa24d417900",
+      "sha256": "d87b310c38837c5a836dbcd273df71bad220d31b6d0aa2f0bf51afa24d417900"
+    },
+    "src/tt_pin_engine.v": {
+      "classification": "Zona frozen physical input",
+      "input_sha256": "9225c8e5c6b4f41d19133b049afec096b631b6d8b2cf8fdb8908c8812db29a36",
+      "sha256": "9225c8e5c6b4f41d19133b049afec096b631b6d8b2cf8fdb8908c8812db29a36"
+    },
+    "test/Makefile": {
+      "classification": "Tiny Tapeout template with Zona simulation paths",
+      "input_sha256": "0fcb3f116a3a279f4b59697da4315d2f7f6d674ea57164bbe4bb9b30b82ad673",
+      "sha256": "1678ab26816f4b70ea0977aac95a66f52ea114f61fa5e17b800dadaaa9480af7"
+    },
+    "test/README.md": {
+      "classification": "Tiny Tapeout template Apache-2.0",
+      "input_sha256": "725c04fcc2293d2ac2b3bdca4faad1125a424ee7fcebc8fd66276d87bf30a6e6",
+      "sha256": "725c04fcc2293d2ac2b3bdca4faad1125a424ee7fcebc8fd66276d87bf30a6e6"
+    },
+    "test/models/RM_IHPSG13_2P_64x32_c2.v": {
+      "classification": "Verbatim IHP PDK Apache-2.0",
+      "input_sha256": "9fe5ee57f184e118d903f929905306bdda5910db675a9adfda00246503d1858a",
+      "sha256": "9fe5ee57f184e118d903f929905306bdda5910db675a9adfda00246503d1858a"
+    },
+    "test/models/RM_IHPSG13_2P_core_behavioral_ideal.v": {
+      "classification": "Verbatim IHP PDK Apache-2.0",
+      "input_sha256": "f8cae0777b71791e803e56bea5eb766053135c465ff0897615f688af382c1bca",
+      "sha256": "f8cae0777b71791e803e56bea5eb766053135c465ff0897615f688af382c1bca"
+    },
+    "test/output/.gitkeep": {
+      "classification": "Empty directory marker",
+      "input_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "test/requirements.txt": {
+      "classification": "Tiny Tapeout template Apache-2.0",
+      "input_sha256": "4273151bc1544b57436ccd1af30e6428beb0291e4f9fba3307db8115ef53f60d",
+      "sha256": "4273151bc1544b57436ccd1af30e6428beb0291e4f9fba3307db8115ef53f60d"
+    },
+    "test/tb.gtkw": {
+      "classification": "Tiny Tapeout template Apache-2.0",
+      "input_sha256": "aad62770ad1b98dc6151569c325fdb6101e5fd74e3412e2a0ccb7fbab08c4ba6",
+      "sha256": "aad62770ad1b98dc6151569c325fdb6101e5fd74e3412e2a0ccb7fbab08c4ba6"
+    },
+    "test/tb.v": {
+      "classification": "Tiny Tapeout template pin harness adapted to Zona",
+      "input_sha256": "43d5f6500930f530753274855e7e0c7678f39b5e47ca3615657a5fb03a43eeda",
+      "sha256": "24ff0560b0fcbefa3e6d895c9768cc7ee5d972382addeee1274fee04ed1d7d15"
+    },
+    "test/test_engine_contract.py": {
+      "classification": "Zona project-owned pinned protocol bench",
+      "input_sha256": "28a5af0a00476e11a8063029b753dc740ab6554b53b1bb748aac12ddd31d9979",
+      "sha256": "28a5af0a00476e11a8063029b753dc740ab6554b53b1bb748aac12ddd31d9979"
+    },
+    "test/test_full_rate_fetch_with_reads.py": {
+      "classification": "Zona project-owned pinned protocol bench",
+      "input_sha256": "54630c8f2ec076e870487c1db7a23157d74043ea61018355705d6dca64990ee6",
+      "sha256": "54630c8f2ec076e870487c1db7a23157d74043ea61018355705d6dca64990ee6"
+    },
+    "test/test_i2c_read_pin.py": {
+      "classification": "Zona project-owned pinned protocol bench",
+      "input_sha256": "8af12c1fc219aec8aacaf6dd4b3166249b80a48ff0b8ea5ac6121cc8c82ab63c",
+      "sha256": "8af12c1fc219aec8aacaf6dd4b3166249b80a48ff0b8ea5ac6121cc8c82ab63c"
+    },
+    "test/test_program_read_boundaries.py": {
+      "classification": "Zona project-owned pinned protocol bench",
+      "input_sha256": "3ba19552f5fd647d5e4fa5c33e6b4fc4d483e47e918aeaf4fe93d10f6ee661e2",
+      "sha256": "3ba19552f5fd647d5e4fa5c33e6b4fc4d483e47e918aeaf4fe93d10f6ee661e2"
+    },
+    "test/test_serial_engine.py": {
+      "classification": "Zona project-owned pinned protocol bench",
+      "input_sha256": "2ff2c33497e0720f6bd77134ee9065dcee48d05ea20f6ad158700abb6c629ab8",
+      "sha256": "2ff2c33497e0720f6bd77134ee9065dcee48d05ea20f6ad158700abb6c629ab8"
+    },
+    "test/test_uart_concurrent_read.py": {
+      "classification": "Zona project-owned pinned protocol bench",
+      "input_sha256": "acfaa7e0f8c96c8f4fab099f4e2cc0d6a1cfedd303f3a30b3ded301ca2d08cd9",
+      "sha256": "acfaa7e0f8c96c8f4fab099f4e2cc0d6a1cfedd303f3a30b3ded301ca2d08cd9"
+    },
+    "test/test_uart_receive_pin.py": {
+      "classification": "Zona project-owned pinned protocol bench",
+      "input_sha256": "baf459d8832c6bd98ec207380b56c81f1946458e6995b9e0a036d4287349773a",
+      "sha256": "baf459d8832c6bd98ec207380b56c81f1946458e6995b9e0a036d4287349773a"
+    },
+    "test/test_uart_release_image.py": {
+      "classification": "Zona validated firmware bench",
+      "input_sha256": "abf7012cb462cc1197f00e6899c8e99579ba42cc09aa7e0151ac863444aaf215",
+      "sha256": "abf7012cb462cc1197f00e6899c8e99579ba42cc09aa7e0151ac863444aaf215"
+    },
+    "test/zona_models.mk": {
+      "classification": "Clara's reviewed source-list integration",
+      "input_sha256": "46bb4857e8ae84e5f2f9691c2ed1aff1422275c527674f06151fd3b1b7127ad5",
+      "sha256": "46bb4857e8ae84e5f2f9691c2ed1aff1422275c527674f06151fd3b1b7127ad5"
+    },
+    "tools/engine_contract.py": {
+      "classification": "Zona original contract and verified capture encoder integration",
+      "input_sha256": "357e49601c5b59b6cf0ac60e3ba5eb55c637cf46dfc4027f45716587aa14c839",
+      "parent_sha256": "357e49601c5b59b6cf0ac60e3ba5eb55c637cf46dfc4027f45716587aa14c839",
+      "sha256": "7842c63065596b02713daaa52e74be432c0c56bdf1c29e49de03b2ac3911d51a"
+    },
+    "tools/host_protocol.py": {
+      "classification": "Zona original host framing plus reviewed RESULT payload and response sizing",
+      "input_sha256": "3d575e6f487ae418b407d500cb1a995e8dac8520cfba026d6be497453e333c66",
+      "parent_sha256": "3d575e6f487ae418b407d500cb1a995e8dac8520cfba026d6be497453e333c66",
+      "sha256": "6688018cc2c809455f8e318f47bb10457a8183ce7c9fe539e9330e8c79ab1b54"
+    },
+    "tools/protocol_programs.py": {
+      "classification": "Zona project-owned pinned bench dependency",
+      "input_sha256": "742b30c8d79e96501b8f958c382ba628f969d0c75a70aad06fc511112172921e",
+      "sha256": "742b30c8d79e96501b8f958c382ba628f969d0c75a70aad06fc511112172921e"
+    }
+  },
+  "pdk": "89d42ee6d2fd9b50b86a1aada6fee6673c3e6008",
+  "prior_source_inventory_sha256": "81ac1154ccbff91c98fa6d9906da1ba8fbf7fb72c6235e06579fceb56af2b825",
+  "project_anchor": "d15316282fcea685983869d597c1cfd4c47e26e7",
+  "reference_release_inventory_sha256": "da9e1af41bfef999bbd40f3f31d2efcb36d7bf8fb000aa54154bc75bbde97b03",
+  "result_framing_worker_report_sha256": "5c858478bd80eb29ee53a54f662cdaad324d2b801dea037fba7951d3f9b2eadc",
+  "scope": "Independent Zona source candidate. Capture encode/decode and existing receiver input are locally checked. Native regenerated physical views and hosted acceptance remain open.",
+  "source_pdn_overlay_manifest_sha256": "661e3542fbba98dea021007d5f28d9d3a0450b5fc01cab74bd98ec5ddc16762f",
+  "template": "1b6c4c79c9f29510ba8bfe4a61c7dfcc9f202063",
+  "template_example_files_omitted": [
+    "src/project.v",
+    "test/test.py"
+  ],
+  "tiny_tapeout_action": "df73a1e7b52e940423ff55f9354b2b8140d38cb7",
+  "vendor_include_worker_sha256": "94fea6ecaa78667372463408cf350cd816720edfdccaa89f152feb11461a5da3"
+}

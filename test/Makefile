@@ -6,7 +6,7 @@ SIM ?= icarus
 FST ?= -fst # Use more efficient FST format
 TOPLEVEL_LANG ?= verilog
 SRC_DIR = $(PWD)/../src
-PROJECT_SOURCES = project.v
+PROJECT_SOURCES = tt_pin_engine.v serial_loader.v pin_engine.v program_store_64x32.v
 
 ifneq ($(GATES),yes)
 
@@ -43,7 +43,13 @@ VERILOG_SOURCES += $(PWD)/tb.v
 TOPLEVEL = tb
 
 # List test modules to run, separated by commas and without the .py suffix:
-COCOTB_TEST_MODULES = test
+COCOTB_TEST_MODULES = test_serial_engine,test_uart_receive_pin,test_uart_concurrent_read,test_i2c_read_pin,test_program_read_boundaries,test_full_rate_fetch_with_reads,test_uart_release_image
+
+export PYTHONPATH := $(abspath ..):$(abspath ../firmware)
+export PROTOCOL_EVIDENCE_DIR := $(CURDIR)/output
+export ZONA_UART_ASSEMBLY := $(abspath ../firmware/uart_tx_96.asm)
+export ZONA_UART_TRACE := $(CURDIR)/output/uart-example.json
+include $(CURDIR)/zona_models.mk
 
 # include cocotb's make rules to take care of the simulator setup
 include $(shell cocotb-config --makefiles)/Makefile.sim
