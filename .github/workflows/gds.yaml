@@ -1,3 +1,4 @@
+# Zona adapted this Tiny Tapeout template workflow to disable the Pages viewer for private validation.
 name: gds
 
 on:

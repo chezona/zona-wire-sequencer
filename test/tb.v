@@ -1,3 +1,4 @@
+// Zona adapted this Tiny Tapeout template bench to instantiate its top module and remove automatic waveform dumping.
 `default_nettype none
 `timescale 1ns / 1ps
 

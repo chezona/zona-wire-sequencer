@@ -29,8 +29,8 @@
     ".github/workflows/gds.yaml": {
       "classification": "Tiny Tapeout template Apache-2.0 with the private CI Pages deployment disabled",
       "input_sha256": "72b449d7e552a92814f3adba428550a84b88aa4373b9f5d9743d2080876eb729",
-      "parent_sha256": "72b449d7e552a92814f3adba428550a84b88aa4373b9f5d9743d2080876eb729",
-      "sha256": "a83c9aaf8ffa18e616cd1987e083675d6bdeb32ccea0fa280245cee9ad7a99d3"
+      "parent_sha256": "a83c9aaf8ffa18e616cd1987e083675d6bdeb32ccea0fa280245cee9ad7a99d3",
+      "sha256": "7f563763495d854abb7982d5af101e1733863254868c616f3c0d86dde37301b8"
     },
     ".github/workflows/test.yaml": {
       "classification": "Tiny Tapeout template Apache-2.0",
@@ -183,7 +183,8 @@
     "test/Makefile": {
       "classification": "Tiny Tapeout template with Zona simulation paths",
       "input_sha256": "0fcb3f116a3a279f4b59697da4315d2f7f6d674ea57164bbe4bb9b30b82ad673",
-      "sha256": "1678ab26816f4b70ea0977aac95a66f52ea114f61fa5e17b800dadaaa9480af7"
+      "parent_sha256": "1678ab26816f4b70ea0977aac95a66f52ea114f61fa5e17b800dadaaa9480af7",
+      "sha256": "b80d5d7b32b1ec94912de27d8df66752ba4593789432ef7b917628c7464e908c"
     },
     "test/README.md": {
       "classification": "Tiny Tapeout template Apache-2.0",
@@ -218,7 +219,8 @@
     "test/tb.v": {
       "classification": "Tiny Tapeout template pin harness adapted to Zona",
       "input_sha256": "43d5f6500930f530753274855e7e0c7678f39b5e47ca3615657a5fb03a43eeda",
-      "sha256": "24ff0560b0fcbefa3e6d895c9768cc7ee5d972382addeee1274fee04ed1d7d15"
+      "parent_sha256": "24ff0560b0fcbefa3e6d895c9768cc7ee5d972382addeee1274fee04ed1d7d15",
+      "sha256": "55517f59e6a02b05414eb6935c25a5f949062f703aeb0347cd415d00a6c6fec1"
     },
     "test/test_engine_contract.py": {
       "classification": "Zona project-owned pinned protocol bench",

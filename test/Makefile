@@ -1,3 +1,4 @@
+# Zona adapted this Tiny Tapeout template Makefile to select its RTL and tests and add model and trace paths.
 # Makefile
 # See https://docs.cocotb.org/en/stable/quickstart.html for more info
 
