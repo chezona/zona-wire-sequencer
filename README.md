@@ -64,7 +64,16 @@ copyright and Apache-2.0 headers. They are verbatim copies from Ciel PDK
 pin `89d42ee6d2fd9b50b86a1aada6fee6673c3e6008`. The physical macro views
 come from the installed PDK. See [LICENSE](LICENSE).
 
-This source candidate includes the eleven-gap SRAM power-grid hook. The
-separate filled-reference DEF repair passed strict local LVS and the pinned
-local Tiny Tapeout precheck. The source hook still needs a native rebuild.
-SRAM electrical closure and hosted Tiny Tapeout acceptance remain pending.
+## Verification status
+
+The `be792cb` test sources passed nine RTL cases and the same nine cases
+on the retained `bac5cf00` filled gate netlist. The suite exercises uploaded
+UART, SPI and I²C programs after reset. Both executions produced identical
+protocol traces.
+
+The local `bac5cf00` layout includes the eleven-gap SRAM power-grid hook.
+It passed all ten pinned Tiny Tapeout prechecks and strict LVS. Setup and
+hold met the 50 MHz target at three cell corners with nominal extracted RC.
+Eight SRAM output capacitance warnings persist in each corner, with one
+typical-corner and two slow-corner slew warnings. Hosted GDS, precheck and
+same-netlist gate verification of the final release are pending.

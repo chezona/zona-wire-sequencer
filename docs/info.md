@@ -4,7 +4,8 @@ Zona Wire Sequencer is the local release name for the independent rebuild.
 An external host uploads a program of up to 64 32-bit words after reset.
 The program executes against eight digital pins. The SRAM variant provides
 a separate host read port so the host can inspect the program during a run.
-The target is 8×4 IHP CMOS5L at 50 MHz. The integrated timing gate is open.
+The target is 8×4 IHP CMOS5L at 50 MHz. The local reference met setup and
+hold at this target. See the [verification status](../README.md#verification-status).
 
 ## Pins and host transactions
 

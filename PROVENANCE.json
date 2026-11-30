@@ -60,13 +60,14 @@
     "README.md": {
       "classification": "Zona original example and verification guide",
       "input_sha256": "9baf0a5d5844def36c4dd63c0f58d010c08f9e7b67659fceb730caef2057c3c6",
-      "parent_sha256": "686b1701d29aa634e9ee6d3750e7d5c46a1ad2a35c64187ee98539c606059bae",
-      "sha256": "d7f41e61a7060db5f3f8f9785ba318a32117196bed24cb73feaf386851aa23fa"
+      "parent_sha256": "d7f41e61a7060db5f3f8f9785ba318a32117196bed24cb73feaf386851aa23fa",
+      "sha256": "b98c07b50ec3a26d7f9d23dd1c5fa8078e1b1eee573f7f75f45f87ec7866e05b"
     },
     "docs/info.md": {
       "classification": "Zona original interface reference",
       "input_sha256": "79838b89f615152a7f9052c7204bdf3ebfbb7ff5ea706707c44fef0f97a4159f",
-      "sha256": "79838b89f615152a7f9052c7204bdf3ebfbb7ff5ea706707c44fef0f97a4159f"
+      "parent_sha256": "79838b89f615152a7f9052c7204bdf3ebfbb7ff5ea706707c44fef0f97a4159f",
+      "sha256": "9ae0c3216d583f13bce8860cec074b291331fedd4cadcef4a53a4b5c3be3e410"
     },
     "firmware/assemble_zona.py": {
       "classification": "Zona original release software staging",
